@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SPORTZONE — спортивний магазин одягу, взуття та інвентарю.">
+  <title>SPORTZONE — спортивний магазин</title>
+  <style>
+    :root { --bg:#0b1220; --panel:#121d30; --muted:#a9b7ca; --text:#f4f7fb; --accent:#a3e635; --accent2:#65a30d; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1100px,92%); margin:auto; }
+    header { position:sticky; top:0; z-index:5; background:rgba(11,18,32,.94); border-bottom:1px solid #26344a; backdrop-filter:blur(10px); }
+    nav { min-height:70px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .logo { font-weight:900; font-size:1.45rem; letter-spacing:1px; }
+    .logo span { color:var(--accent); }
+    .navlinks { display:flex; gap:22px; color:var(--muted); font-size:.95rem; }
+    .navlinks a:hover { color:var(--accent); }
+    .hero { padding:76px 0 64px; background:radial-gradient(ellipse at 80% 20%,#29421b 0,transparent 35%),linear-gradient(135deg,#101d30,#0b1220 65%); }
+    .hero-grid { display:grid; grid-template-columns:1.1fr .9fr; align-items:center; gap:35px; }
+    .eyebrow { color:var(--accent); font-weight:bold; text-transform:uppercase; letter-spacing:2px; font-size:.8rem; }
+    h1 { font-size:clamp(2.5rem,6vw,4.8rem); line-height:1.03; margin:14px 0 20px; }
+    h1 span { color:var(--accent); }
+    .lead { color:var(--muted); max-width:590px; font-size:1.1rem; }
+    .btn { display:inline-block; margin-top:18px; padding:13px 22px; border-radius:9px; background:var(--accent); color:#17230b; font-weight:800; }
+    .btn:hover { background:#bef264; }
+    .hero-art { min-height:290px; border-radius:24px; padding:25px; display:flex; align-items:center; justify-content:center; background:linear-gradient(145deg,#253b1d,#152235); border:1px solid #3a5428; font-size:7rem; }
+    section { padding:62px 0; }
+    .section-head { margin-bottom:28px; }
+    h2 { font-size:2rem; margin:0 0 8px; }
+    .sub { color:var(--muted); margin:0; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { background:var(--panel); border:1px solid #26364d; border-radius:16px; padding:23px; }
+    .card .emoji { font-size:2.5rem; }
+    .card h3 { margin:12px 0 7px; }
+    .card p { color:var(--muted); margin:0; }
+    .promo { background:linear-gradient(110deg,#1e3218,#172638); border:1px solid #3b5728; border-radius:20px; padding:30px; display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .promo p { color:var(--muted); margin-bottom:0; }
+    .info-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    .student { color:var(--muted); }
+    .student strong { color:var(--text); }
+    footer { border-top:1px solid #26344a; padding:25px 0; color:var(--muted); font-size:.9rem; }
+    @media(max-width:760px) { .hero-grid,.info-grid { grid-template-columns:1fr; } .cards { grid-template-columns:1fr; } .navlinks { gap:12px; font-size:.82rem; } .hero { padding-top:48px; } .hero-art { min-height:180px; font-size:5rem; } }
+    @media(max-width:440px) { nav { align-items:flex-start; flex-direction:column; padding:14px 0; } .navlinks { flex-wrap:wrap; } .promo { align-items:flex-start; flex-direction:column; } }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="logo" href="#">SPORT<span>ZONE</span></a>
+    <div class="navlinks">
+      <a href="#catalog">Категорії</a>
+      <a href="#advantages">Переваги</a>
+      <a href="#contacts">Контакти</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Твій рух — твоя сила</div>
+        <h1>Обирай спорт.<br><span>Обирай себе.</span></h1>
+        <p class="lead">SPORTZONE — навчальний демонстраційний вебсайт спортивного магазину. Тут зібрані товари для тренувань, активного відпочинку та щоденного руху.</p>
+        <a class="btn" href="#catalog">Переглянути категорії</a>
+      </div>
+      <div class="hero-art" aria-label="Спортивний інвентар">🏋️‍♂️</div>
+    </div>
+  </section>
+
+  <section id="catalog" class="wrap">
+    <div class="section-head">
+      <h2>Категорії товарів</h2>
+      <p class="sub">Основні напрямки асортименту SPORTZONE.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="emoji">👟</div><h3>Спортивне взуття</h3><p>Кросівки для бігу, тренувань, залу та активного відпочинку.</p></article>
+      <article class="card"><div class="emoji">👕</div><h3>Одяг для спорту</h3><p>Футболки, спортивні костюми, шорти та зручний одяг для тренувань.</p></article>
+      <article class="card"><div class="emoji">⚽</div><h3>Інвентар</h3><p>М’ячі, гантелі, еспандери, килимки та аксесуари для занять спортом.</p></article>
+    </div>
+  </section>
+
+  <section id="advantages" class="wrap">
+    <div class="promo">
+      <div><h2>Підготуйся до нових перемог</h2><p>Обирай спорядження, став цілі та рухайся вперед.</p></div>
+      <a class="btn" href="#contacts">Дізнатися більше</a>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head"><h2>Чому SPORTZONE?</h2><p class="sub">Три принципи нашого навчального магазину.</p></div>
+    <div class="cards">
+      <article class="card"><div class="emoji">🎯</div><h3>Для різних цілей</h3><p>Товари для початківців, аматорів і тих, хто регулярно тренується.</p></article>
+      <article class="card"><div class="emoji">💪</div><h3>Активний спосіб життя</h3><p>Допомагаємо зробити рух і фізичну активність частиною щоденного життя.</p></article>
+      <article class="card"><div class="emoji">🛡️</div><h3>Зручний вибір</h3><p>Зрозумілі категорії та короткий опис призначення товарів.</p></article>
+    </div>
+  </section>
+
+  <section id="contacts" class="wrap">
+    <div class="info-grid">
+      <div class="card"><h2>Контактна інформація</h2><p class="sub">Навчальний демонстраційний проєкт. Дані магазину умовні.</p><p>Електронна пошта: info@sportzone.example</p><p>Графік роботи: Пн–Сб, 09:00–18:00</p></div>
+      <div class="card"><h2>Відомості про студента</h2><p class="student"><strong>Прізвище та ім'я:</strong> Панасенко Михайло </p><p class="student"><strong>Група:</strong> КМП-23-2/9</p><p class="student"><strong>Індивідуальний варіант:</strong> 14 — Спортивний магазин</p></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 SPORTZONE. Навчальний проєкт для лабораторної роботи №8.</div></footer>
+</body>
+</html>
